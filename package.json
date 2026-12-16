@@ -2,6 +2,7 @@
   "name": "festival-control-amplify",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "main": "expo/AppEntry",
   "scripts": {
     "start": "expo start",
