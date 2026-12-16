@@ -2,6 +2,10 @@
 
 Demo de operaciones de festival para Expo Web. Mantiene la identidad visual del cuaderno 04-PILARES-SERVERLESS: fondo `#090909`, cards `#151515`, acento `#FF2F92`, confirmado `#39D98A` y retrasado `#F5C542`.
 
+## Requisitos
+
+- Node.js 22.15 o superior para las herramientas de despliegue de Amplify.
+
 ## Inicio rápido
 
 ```bash
@@ -17,7 +21,7 @@ La app necesita `amplify_outputs.json`, generado al desplegar el backend. Este a
 npm run build:web
 ```
 
-El resultado estático se genera en `dist/`. Conecta la rama `demo/backend` en Amplify Hosting con Fullstack CI/CD y usa `amplify.yml`. El pipeline despliega Amplify Data y después publica `dist/`.
+El resultado estático se genera en `dist/`. Conecta en Amplify Hosting la rama que usarás para la demo, activa Fullstack CI/CD y usa `amplify.yml`. El pipeline despliega Amplify Data y después publica `dist/`.
 
 El modelo `Event` está en `amplify/data/resource.ts`. Amplify Data genera la API GraphQL de AppSync y la tabla DynamoDB. La API usa una API key pública para esta demo; no guardes datos sensibles.
 
